@@ -1,0 +1,567 @@
+/* POP-UP ANNIVERSAIRE */
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  overflow: hidden;
+  background-image: url(https://xatimg.com/image/AtiNoq31HRuQ.jpg);
+  background-repeat: no-repeat;
+}
+.pop-main-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.wish {
+    margin: 0;
+    padding: 0;
+   position: absolute;
+    top: 40%;
+    width: 100%;
+    text-align: center;
+    font-size: 3em;
+    color: red;
+    letter-spacing: 0.1em;
+    font-family: 'Pacifico', cursive;
+    background: -webkit-linear-gradient(#ffff00, #ff1493);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-animation: hue 3s infinite ease-in-out;
+}
+
+.dorothystanding {
+	position: fixed;
+	bottom: 0;
+	left: 79%;
+	bottom: 150px;
+	z-index: 300;
+}
+.totostanding {
+	position: fixed;
+	bottom: 0;
+	left: 5%;
+	bottom: 150px;
+	z-index: 500;
+}
+
+@-webkit-keyframes hue {
+    0% {
+        -webkit-filter: hue-rotate(0deg);
+        transform: scale(1) rotate(0deg);
+    }
+
+    50% {
+        -webkit-filter: hue-rotate(360deg);
+        transform: scale(1.2) rotate(5deg);
+    }
+}
+.pyro > .before,
+.pyro > .after {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  box-shadow: 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff,
+    0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff,
+    0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff,
+    0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff,
+    0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff,
+    0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff,
+    0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff, 0 0 #fff,
+    0 0 #fff, 0 0 #fff, 0 0 #fff;
+  -moz-animation: 1s bang ease-out infinite backwards,
+    1s gravity ease-in infinite backwards, 5s position linear infinite backwards;
+  -webkit-animation: 1s bang ease-out infinite backwards,
+    1s gravity ease-in infinite backwards, 5s position linear infinite backwards;
+  -o-animation: 1s bang ease-out infinite backwards,
+    1s gravity ease-in infinite backwards, 5s position linear infinite backwards;
+  -ms-animation: 1s bang ease-out infinite backwards,
+    1s gravity ease-in infinite backwards, 5s position linear infinite backwards;
+  animation: 1s bang ease-out infinite backwards,
+    1s gravity ease-in infinite backwards, 5s position linear infinite backwards;
+}
+
+.pyro > .after {
+  -moz-animation-delay: 1.25s, 1.25s, 1.25s;
+  -webkit-animation-delay: 1.25s, 1.25s, 1.25s;
+  -o-animation-delay: 1.25s, 1.25s, 1.25s;
+  -ms-animation-delay: 1.25s, 1.25s, 1.25s;
+  animation-delay: 1.25s, 1.25s, 1.25s;
+  -moz-animation-duration: 1.25s, 1.25s, 6.25s;
+  -webkit-animation-duration: 1.25s, 1.25s, 6.25s;
+  -o-animation-duration: 1.25s, 1.25s, 6.25s;
+  -ms-animation-duration: 1.25s, 1.25s, 6.25s;
+  animation-duration: 1.25s, 1.25s, 6.25s;
+}
+
+@-webkit-keyframes bang {
+  to {
+    box-shadow: 239px -126.6666666667px hsl(24deg, 100%, 50%),
+      72px -93.6666666667px hsl(98deg, 100%, 50%),
+      -166px -48.6666666667px hsl(42deg, 100%, 50%),
+      -244px 72.3333333333px hsl(289deg, 100%, 50%),
+      -207px -161.6666666667px hsl(90deg, 100%, 50%),
+      135px -369.6666666667px hsl(296deg, 100%, 50%),
+      -34px -410.6666666667px hsl(181deg, 100%, 50%),
+      122px -54.6666666667px hsl(268deg, 100%, 50%),
+      -230px 29.3333333333px hsl(13deg, 100%, 50%),
+      -122px -139.6666666667px hsl(40deg, 100%, 50%),
+      246px -131.6666666667px hsl(52deg, 100%, 50%),
+      -199px -84.6666666667px hsl(306deg, 100%, 50%),
+      -1px -380.6666666667px hsl(178deg, 100%, 50%),
+      99px -225.6666666667px hsl(295deg, 100%, 50%),
+      90px -302.6666666667px hsl(37deg, 100%, 50%),
+      80px -209.6666666667px hsl(171deg, 100%, 50%),
+      136px -318.6666666667px hsl(239deg, 100%, 50%),
+      -225px -52.6666666667px hsl(295deg, 100%, 50%),
+      -180px -381.6666666667px hsl(134deg, 100%, 50%),
+      -126px 63.3333333333px hsl(115deg, 100%, 50%),
+      -162px 69.3333333333px hsl(324deg, 100%, 50%),
+      -137px -68.6666666667px hsl(140deg, 100%, 50%),
+      47px -228.6666666667px hsl(286deg, 100%, 50%),
+      63px -59.6666666667px hsl(342deg, 100%, 50%),
+      53px -176.6666666667px hsl(203deg, 100%, 50%),
+      63px -236.6666666667px hsl(172deg, 100%, 50%),
+      222px 76.3333333333px hsl(177deg, 100%, 50%),
+      -38px 6.3333333333px hsl(324deg, 100%, 50%),
+      75px -219.6666666667px hsl(162deg, 100%, 50%),
+      -77px -362.6666666667px hsl(329deg, 100%, 50%),
+      118px 30.3333333333px hsl(191deg, 100%, 50%),
+      -93px -151.6666666667px hsl(237deg, 100%, 50%),
+      -16px -173.6666666667px hsl(181deg, 100%, 50%),
+      164px -23.6666666667px hsl(289deg, 100%, 50%),
+      87px -67.6666666667px hsl(127deg, 100%, 50%),
+      -206px -336.6666666667px hsl(343deg, 100%, 50%),
+      13px -197.6666666667px hsl(220deg, 100%, 50%),
+      -165px -299.6666666667px hsl(282deg, 100%, 50%),
+      83px -340.6666666667px hsl(7deg, 100%, 50%),
+      30px -390.6666666667px hsl(194deg, 100%, 50%),
+      -97px -231.6666666667px hsl(96deg, 100%, 50%),
+      -225px -290.6666666667px hsl(211deg, 100%, 50%),
+      -181px -402.6666666667px hsl(63deg, 100%, 50%),
+      -45px -12.6666666667px hsl(155deg, 100%, 50%),
+      -16px -33.6666666667px hsl(205deg, 100%, 50%),
+      164px -91.6666666667px hsl(6deg, 100%, 50%),
+      26px 63.3333333333px hsl(235deg, 100%, 50%),
+      93px 4.3333333333px hsl(294deg, 100%, 50%),
+      -100px 69.3333333333px hsl(52deg, 100%, 50%),
+      209px -233.6666666667px hsl(333deg, 100%, 50%),
+      242px -78.6666666667px hsl(75deg, 100%, 50%);
+  }
+}
+@-moz-keyframes bang {
+  to {
+    box-shadow: 239px -126.6666666667px hsl(24deg, 100%, 50%),
+      72px -93.6666666667px hsl(98deg, 100%, 50%),
+      -166px -48.6666666667px hsl(42deg, 100%, 50%),
+      -244px 72.3333333333px hsl(289deg, 100%, 50%),
+      -207px -161.6666666667px hsl(90deg, 100%, 50%),
+      135px -369.6666666667px hsl(296deg, 100%, 50%),
+      -34px -410.6666666667px hsl(181deg, 100%, 50%),
+      122px -54.6666666667px hsl(268deg, 100%, 50%),
+      -230px 29.3333333333px hsl(13deg, 100%, 50%),
+      -122px -139.6666666667px hsl(40deg, 100%, 50%),
+      246px -131.6666666667px hsl(52deg, 100%, 50%),
+      -199px -84.6666666667px hsl(306deg, 100%, 50%),
+      -1px -380.6666666667px hsl(178deg, 100%, 50%),
+      99px -225.6666666667px hsl(295deg, 100%, 50%),
+      90px -302.6666666667px hsl(37deg, 100%, 50%),
+      80px -209.6666666667px hsl(171deg, 100%, 50%),
+      136px -318.6666666667px hsl(239deg, 100%, 50%),
+      -225px -52.6666666667px hsl(295deg, 100%, 50%),
+      -180px -381.6666666667px hsl(134deg, 100%, 50%),
+      -126px 63.3333333333px hsl(115deg, 100%, 50%),
+      -162px 69.3333333333px hsl(324deg, 100%, 50%),
+      -137px -68.6666666667px hsl(140deg, 100%, 50%),
+      47px -228.6666666667px hsl(286deg, 100%, 50%),
+      63px -59.6666666667px hsl(342deg, 100%, 50%),
+      53px -176.6666666667px hsl(203deg, 100%, 50%),
+      63px -236.6666666667px hsl(172deg, 100%, 50%),
+      222px 76.3333333333px hsl(177deg, 100%, 50%),
+      -38px 6.3333333333px hsl(324deg, 100%, 50%),
+      75px -219.6666666667px hsl(162deg, 100%, 50%),
+      -77px -362.6666666667px hsl(329deg, 100%, 50%),
+      118px 30.3333333333px hsl(191deg, 100%, 50%),
+      -93px -151.6666666667px hsl(237deg, 100%, 50%),
+      -16px -173.6666666667px hsl(181deg, 100%, 50%),
+      164px -23.6666666667px hsl(289deg, 100%, 50%),
+      87px -67.6666666667px hsl(127deg, 100%, 50%),
+      -206px -336.6666666667px hsl(343deg, 100%, 50%),
+      13px -197.6666666667px hsl(220deg, 100%, 50%),
+      -165px -299.6666666667px hsl(282deg, 100%, 50%),
+      83px -340.6666666667px hsl(7deg, 100%, 50%),
+      30px -390.6666666667px hsl(194deg, 100%, 50%),
+      -97px -231.6666666667px hsl(96deg, 100%, 50%),
+      -225px -290.6666666667px hsl(211deg, 100%, 50%),
+      -181px -402.6666666667px hsl(63deg, 100%, 50%),
+      -45px -12.6666666667px hsl(155deg, 100%, 50%),
+      -16px -33.6666666667px hsl(205deg, 100%, 50%),
+      164px -91.6666666667px hsl(6deg, 100%, 50%),
+      26px 63.3333333333px hsl(235deg, 100%, 50%),
+      93px 4.3333333333px hsl(294deg, 100%, 50%),
+      -100px 69.3333333333px hsl(52deg, 100%, 50%),
+      209px -233.6666666667px hsl(333deg, 100%, 50%),
+      242px -78.6666666667px hsl(75deg, 100%, 50%);
+  }
+}
+@-o-keyframes bang {
+  to {
+    box-shadow: 239px -126.6666666667px hsl(24deg, 100%, 50%),
+      72px -93.6666666667px hsl(98deg, 100%, 50%),
+      -166px -48.6666666667px hsl(42deg, 100%, 50%),
+      -244px 72.3333333333px hsl(289deg, 100%, 50%),
+      -207px -161.6666666667px hsl(90deg, 100%, 50%),
+      135px -369.6666666667px hsl(296deg, 100%, 50%),
+      -34px -410.6666666667px hsl(181deg, 100%, 50%),
+      122px -54.6666666667px hsl(268deg, 100%, 50%),
+      -230px 29.3333333333px hsl(13deg, 100%, 50%),
+      -122px -139.6666666667px hsl(40deg, 100%, 50%),
+      246px -131.6666666667px hsl(52deg, 100%, 50%),
+      -199px -84.6666666667px hsl(306deg, 100%, 50%),
+      -1px -380.6666666667px hsl(178deg, 100%, 50%),
+      99px -225.6666666667px hsl(295deg, 100%, 50%),
+      90px -302.6666666667px hsl(37deg, 100%, 50%),
+      80px -209.6666666667px hsl(171deg, 100%, 50%),
+      136px -318.6666666667px hsl(239deg, 100%, 50%),
+      -225px -52.6666666667px hsl(295deg, 100%, 50%),
+      -180px -381.6666666667px hsl(134deg, 100%, 50%),
+      -126px 63.3333333333px hsl(115deg, 100%, 50%),
+      -162px 69.3333333333px hsl(324deg, 100%, 50%),
+      -137px -68.6666666667px hsl(140deg, 100%, 50%),
+      47px -228.6666666667px hsl(286deg, 100%, 50%),
+      63px -59.6666666667px hsl(342deg, 100%, 50%),
+      53px -176.6666666667px hsl(203deg, 100%, 50%),
+      63px -236.6666666667px hsl(172deg, 100%, 50%),
+      222px 76.3333333333px hsl(177deg, 100%, 50%),
+      -38px 6.3333333333px hsl(324deg, 100%, 50%),
+      75px -219.6666666667px hsl(162deg, 100%, 50%),
+      -77px -362.6666666667px hsl(329deg, 100%, 50%),
+      118px 30.3333333333px hsl(191deg, 100%, 50%),
+      -93px -151.6666666667px hsl(237deg, 100%, 50%),
+      -16px -173.6666666667px hsl(181deg, 100%, 50%),
+      164px -23.6666666667px hsl(289deg, 100%, 50%),
+      87px -67.6666666667px hsl(127deg, 100%, 50%),
+      -206px -336.6666666667px hsl(343deg, 100%, 50%),
+      13px -197.6666666667px hsl(220deg, 100%, 50%),
+      -165px -299.6666666667px hsl(282deg, 100%, 50%),
+      83px -340.6666666667px hsl(7deg, 100%, 50%),
+      30px -390.6666666667px hsl(194deg, 100%, 50%),
+      -97px -231.6666666667px hsl(96deg, 100%, 50%),
+      -225px -290.6666666667px hsl(211deg, 100%, 50%),
+      -181px -402.6666666667px hsl(63deg, 100%, 50%),
+      -45px -12.6666666667px hsl(155deg, 100%, 50%),
+      -16px -33.6666666667px hsl(205deg, 100%, 50%),
+      164px -91.6666666667px hsl(6deg, 100%, 50%),
+      26px 63.3333333333px hsl(235deg, 100%, 50%),
+      93px 4.3333333333px hsl(294deg, 100%, 50%),
+      -100px 69.3333333333px hsl(52deg, 100%, 50%),
+      209px -233.6666666667px hsl(333deg, 100%, 50%),
+      242px -78.6666666667px hsl(75deg, 100%, 50%);
+  }
+}
+@-ms-keyframes bang {
+  to {
+    box-shadow: 239px -126.6666666667px hsl(24deg, 100%, 50%),
+      72px -93.6666666667px hsl(98deg, 100%, 50%),
+      -166px -48.6666666667px hsl(42deg, 100%, 50%),
+      -244px 72.3333333333px hsl(289deg, 100%, 50%),
+      -207px -161.6666666667px hsl(90deg, 100%, 50%),
+      135px -369.6666666667px hsl(296deg, 100%, 50%),
+      -34px -410.6666666667px hsl(181deg, 100%, 50%),
+      122px -54.6666666667px hsl(268deg, 100%, 50%),
+      -230px 29.3333333333px hsl(13deg, 100%, 50%),
+      -122px -139.6666666667px hsl(40deg, 100%, 50%),
+      246px -131.6666666667px hsl(52deg, 100%, 50%),
+      -199px -84.6666666667px hsl(306deg, 100%, 50%),
+      -1px -380.6666666667px hsl(178deg, 100%, 50%),
+      99px -225.6666666667px hsl(295deg, 100%, 50%),
+      90px -302.6666666667px hsl(37deg, 100%, 50%),
+      80px -209.6666666667px hsl(171deg, 100%, 50%),
+      136px -318.6666666667px hsl(239deg, 100%, 50%),
+      -225px -52.6666666667px hsl(295deg, 100%, 50%),
+      -180px -381.6666666667px hsl(134deg, 100%, 50%),
+      -126px 63.3333333333px hsl(115deg, 100%, 50%),
+      -162px 69.3333333333px hsl(324deg, 100%, 50%),
+      -137px -68.6666666667px hsl(140deg, 100%, 50%),
+      47px -228.6666666667px hsl(286deg, 100%, 50%),
+      63px -59.6666666667px hsl(342deg, 100%, 50%),
+      53px -176.6666666667px hsl(203deg, 100%, 50%),
+      63px -236.6666666667px hsl(172deg, 100%, 50%),
+      222px 76.3333333333px hsl(177deg, 100%, 50%),
+      -38px 6.3333333333px hsl(324deg, 100%, 50%),
+      75px -219.6666666667px hsl(162deg, 100%, 50%),
+      -77px -362.6666666667px hsl(329deg, 100%, 50%),
+      118px 30.3333333333px hsl(191deg, 100%, 50%),
+      -93px -151.6666666667px hsl(237deg, 100%, 50%),
+      -16px -173.6666666667px hsl(181deg, 100%, 50%),
+      164px -23.6666666667px hsl(289deg, 100%, 50%),
+      87px -67.6666666667px hsl(127deg, 100%, 50%),
+      -206px -336.6666666667px hsl(343deg, 100%, 50%),
+      13px -197.6666666667px hsl(220deg, 100%, 50%),
+      -165px -299.6666666667px hsl(282deg, 100%, 50%),
+      83px -340.6666666667px hsl(7deg, 100%, 50%),
+      30px -390.6666666667px hsl(194deg, 100%, 50%),
+      -97px -231.6666666667px hsl(96deg, 100%, 50%),
+      -225px -290.6666666667px hsl(211deg, 100%, 50%),
+      -181px -402.6666666667px hsl(63deg, 100%, 50%),
+      -45px -12.6666666667px hsl(155deg, 100%, 50%),
+      -16px -33.6666666667px hsl(205deg, 100%, 50%),
+      164px -91.6666666667px hsl(6deg, 100%, 50%),
+      26px 63.3333333333px hsl(235deg, 100%, 50%),
+      93px 4.3333333333px hsl(294deg, 100%, 50%),
+      -100px 69.3333333333px hsl(52deg, 100%, 50%),
+      209px -233.6666666667px hsl(333deg, 100%, 50%),
+      242px -78.6666666667px hsl(75deg, 100%, 50%);
+  }
+}
+@keyframes bang {
+  to {
+    box-shadow: 239px -126.6666666667px hsl(24deg, 100%, 50%),
+      72px -93.6666666667px hsl(98deg, 100%, 50%),
+      -166px -48.6666666667px hsl(42deg, 100%, 50%),
+      -244px 72.3333333333px hsl(289deg, 100%, 50%),
+      -207px -161.6666666667px hsl(90deg, 100%, 50%),
+      135px -369.6666666667px hsl(296deg, 100%, 50%),
+      -34px -410.6666666667px hsl(181deg, 100%, 50%),
+      122px -54.6666666667px hsl(268deg, 100%, 50%),
+      -230px 29.3333333333px hsl(13deg, 100%, 50%),
+      -122px -139.6666666667px hsl(40deg, 100%, 50%),
+      246px -131.6666666667px hsl(52deg, 100%, 50%),
+      -199px -84.6666666667px hsl(306deg, 100%, 50%),
+      -1px -380.6666666667px hsl(178deg, 100%, 50%),
+      99px -225.6666666667px hsl(295deg, 100%, 50%),
+      90px -302.6666666667px hsl(37deg, 100%, 50%),
+      80px -209.6666666667px hsl(171deg, 100%, 50%),
+      136px -318.6666666667px hsl(239deg, 100%, 50%),
+      -225px -52.6666666667px hsl(295deg, 100%, 50%),
+      -180px -381.6666666667px hsl(134deg, 100%, 50%),
+      -126px 63.3333333333px hsl(115deg, 100%, 50%),
+      -162px 69.3333333333px hsl(324deg, 100%, 50%),
+      -137px -68.6666666667px hsl(140deg, 100%, 50%),
+      47px -228.6666666667px hsl(286deg, 100%, 50%),
+      63px -59.6666666667px hsl(342deg, 100%, 50%),
+      53px -176.6666666667px hsl(203deg, 100%, 50%),
+      63px -236.6666666667px hsl(172deg, 100%, 50%),
+      222px 76.3333333333px hsl(177deg, 100%, 50%),
+      -38px 6.3333333333px hsl(324deg, 100%, 50%),
+      75px -219.6666666667px hsl(162deg, 100%, 50%),
+      -77px -362.6666666667px hsl(329deg, 100%, 50%),
+      118px 30.3333333333px hsl(191deg, 100%, 50%),
+      -93px -151.6666666667px hsl(237deg, 100%, 50%),
+      -16px -173.6666666667px hsl(181deg, 100%, 50%),
+      164px -23.6666666667px hsl(289deg, 100%, 50%),
+      87px -67.6666666667px hsl(127deg, 100%, 50%),
+      -206px -336.6666666667px hsl(343deg, 100%, 50%),
+      13px -197.6666666667px hsl(220deg, 100%, 50%),
+      -165px -299.6666666667px hsl(282deg, 100%, 50%),
+      83px -340.6666666667px hsl(7deg, 100%, 50%),
+      30px -390.6666666667px hsl(194deg, 100%, 50%),
+      -97px -231.6666666667px hsl(96deg, 100%, 50%),
+      -225px -290.6666666667px hsl(211deg, 100%, 50%),
+      -181px -402.6666666667px hsl(63deg, 100%, 50%),
+      -45px -12.6666666667px hsl(155deg, 100%, 50%),
+      -16px -33.6666666667px hsl(205deg, 100%, 50%),
+      164px -91.6666666667px hsl(6deg, 100%, 50%),
+      26px 63.3333333333px hsl(235deg, 100%, 50%),
+      93px 4.3333333333px hsl(294deg, 100%, 50%),
+      -100px 69.3333333333px hsl(52deg, 100%, 50%),
+      209px -233.6666666667px hsl(333deg, 100%, 50%),
+      242px -78.6666666667px hsl(75deg, 100%, 50%);
+  }
+}
+@-webkit-keyframes gravity {
+  to {
+    transform: translateY(200px);
+    -moz-transform: translateY(200px);
+    -webkit-transform: translateY(200px);
+    -o-transform: translateY(200px);
+    -ms-transform: translateY(200px);
+    opacity: 0;
+  }
+}
+@-moz-keyframes gravity {
+  to {
+    transform: translateY(200px);
+    -moz-transform: translateY(200px);
+    -webkit-transform: translateY(200px);
+    -o-transform: translateY(200px);
+    -ms-transform: translateY(200px);
+    opacity: 0;
+  }
+}
+@-o-keyframes gravity {
+  to {
+    transform: translateY(200px);
+    -moz-transform: translateY(200px);
+    -webkit-transform: translateY(200px);
+    -o-transform: translateY(200px);
+    -ms-transform: translateY(200px);
+    opacity: 0;
+  }
+}
+@-ms-keyframes gravity {
+  to {
+    transform: translateY(200px);
+    -moz-transform: translateY(200px);
+    -webkit-transform: translateY(200px);
+    -o-transform: translateY(200px);
+    -ms-transform: translateY(200px);
+    opacity: 0;
+  }
+}
+@keyframes gravity {
+  to {
+    transform: translateY(200px);
+    -moz-transform: translateY(200px);
+    -webkit-transform: translateY(200px);
+    -o-transform: translateY(200px);
+    -ms-transform: translateY(200px);
+    opacity: 0;
+  }
+}
+@-webkit-keyframes position {
+  0%,
+  19.9% {
+    margin-top: 10%;
+    margin-left: 40%;
+  }
+  20%,
+  39.9% {
+    margin-top: 40%;
+    margin-left: 30%;
+  }
+  40%,
+  59.9% {
+    margin-top: 20%;
+    margin-left: 70%;
+  }
+  60%,
+  79.9% {
+    margin-top: 30%;
+    margin-left: 20%;
+  }
+  80%,
+  99.9% {
+    margin-top: 30%;
+    margin-left: 80%;
+  }
+}
+@-moz-keyframes position {
+  0%,
+  19.9% {
+    margin-top: 10%;
+    margin-left: 40%;
+  }
+  20%,
+  39.9% {
+    margin-top: 40%;
+    margin-left: 30%;
+  }
+  40%,
+  59.9% {
+    margin-top: 20%;
+    margin-left: 70%;
+  }
+  60%,
+  79.9% {
+    margin-top: 30%;
+    margin-left: 20%;
+  }
+  80%,
+  99.9% {
+    margin-top: 30%;
+    margin-left: 80%;
+  }
+}
+@-o-keyframes position {
+  0%,
+  19.9% {
+    margin-top: 10%;
+    margin-left: 40%;
+  }
+  20%,
+  39.9% {
+    margin-top: 40%;
+    margin-left: 30%;
+  }
+  40%,
+  59.9% {
+    margin-top: 20%;
+    margin-left: 70%;
+  }
+  60%,
+  79.9% {
+    margin-top: 30%;
+    margin-left: 20%;
+  }
+  80%,
+  99.9% {
+    margin-top: 30%;
+    margin-left: 80%;
+  }
+}
+@-ms-keyframes position {
+  0%,
+  19.9% {
+    margin-top: 10%;
+    margin-left: 40%;
+  }
+  20%,
+  39.9% {
+    margin-top: 40%;
+    margin-left: 30%;
+  }
+  40%,
+  59.9% {
+    margin-top: 20%;
+    margin-left: 70%;
+  }
+  60%,
+  79.9% {
+    margin-top: 30%;
+    margin-left: 20%;
+  }
+  80%,
+  99.9% {
+    margin-top: 30%;
+    margin-left: 80%;
+  }
+}
+@keyframes position {
+  0%,
+  19.9% {
+    margin-top: 10%;
+    margin-left: 40%;
+  }
+  20%,
+  39.9% {
+    margin-top: 40%;
+    margin-left: 30%;
+  }
+  40%,
+  59.9% {
+    margin-top: 20%;
+    margin-left: 70%;
+  }
+  60%,
+  79.9% {
+    margin-top: 30%;
+    margin-left: 20%;
+  }
+  80%,
+  99.9% {
+    margin-top: 30%;
+    margin-left: 80%;
+  }
+}
+
+
+/* FIN POP-UP ANNIVERSAIRE */

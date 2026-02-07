@@ -1,0 +1,99 @@
+ <!DOCTYPE html>
+<html lang=pt-PT>
+<head>
+<title>Radio Amigos Unidos</title>
+<meta name="description" content="RAU" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv=X-UA-Compatible content="IE=Edge"/>
+<meta property="og:title" content="RAU Player" />
+<meta property="og:description" content="RAU" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="48x48" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="144x144" />
+<link rel="icon" type="image/png" href="https://i.imgur.com/nNh98kV.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://i.imgur.com/nNh98kV.png" sizes="180x180"/>
+<link rel="stylesheet" href="./style.css">
+</div>
+    
+  <body>
+  <div class="pyro">
+  <div class="before"></div>
+  <div class="after"></div>
+</div>
+<div class="pop-main-container">
+<div class="ruban"></div>
+<div class="soleil"></div>
+<div class="verres"></div>
+<div class="ballons"></div>
+<body>
+    <div class="wish">
+        Parabéns Roger!!!
+    </div>
+    <div class="cake">
+        <div class="plate"></div>
+        <div class="layer"></div>
+        <div class="icing">
+            <div class="name">
+            </div>
+        </div>
+    </div>
+<img class="animated fadeIn dorothystanding bt-menu-trigger-out" src="https://xatimg.com/image/1SqvB4xaF9eh.gif" width="300" height="302" alt="Dorothy"/></a> <img class="animated fadeIn totostanding" src="https://xatimg.com/image/RPUKUZVCgWVS.png" width="352" height="413" alt="Toto"/>
+
+</body>
+<script>
+
+    var message = "©arlos Copyright";
+
+    function clickIE4() {
+        if (event.button == 2) {
+            alert(message);
+            return false;
+        }
+    }
+
+    function clickNS4(e) {
+        if (document.layers || document.getElementById && !document.all) {
+            if (e.which == 2 || e.which == 3) {
+                alert(message);
+                return false;
+            }
+        }
+    }
+
+    if (document.layers) {
+        document.captureEvents(Event.MOUSEDOWN);
+        document.onmousedown = clickNS4;
+    } else if (document.all && !document.getElementById) {
+        document.onmousedown = clickIE4;
+    }
+
+    document.oncontextmenu = new Function("alert(message);return false")
+</script>
+<script>
+
+    function disableselect(e) {
+        return false
+    }
+    function reEnable() {
+        return true
+    }
+    document.onselectstart = new Function("return false")
+    if (window.sidebar) {
+        document.onmousedown = disableselect
+        document.onclick = reEnable
+    }
+</script>
+<script>
+        window.oncontextmenu = function () {
+            console.log("Right Click Disabled");
+            return false;
+        }
+    </script> 
+  
+</body>
+</html>
+    
+  </body>
+  
+</html>
